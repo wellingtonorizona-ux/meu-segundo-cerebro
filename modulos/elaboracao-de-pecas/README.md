@@ -1,6 +1,6 @@
 # Elaboração e revisão de peças jurídicas
 
-Versão 1.0 · 27/11/2026
+Versão 1.1 · 01/12/2026
 
 Use `/ELABORAR-PEÇA` na conversa do caso. Informe a fase, o órgão destinatário, a providência pretendida e o material de análise disponível. Mantenha dossiês, dados identificáveis e minutas de casos reais no ambiente autorizado do escritório.
 
@@ -10,6 +10,10 @@ Use `/ELABORAR-PEÇA` na conversa do caso. Informe a fase, o órgão destinatár
 2. Verifique competência, rito, legitimidade, representação, prazo, requisitos da peça, prova indispensável e regras atuais do órgão e do sistema de peticionamento. Para inicial cível, consulte os arts. 319 e 320 do CPC e as exigências específicas do pedido. Em recurso, identifique a decisão e enfrente seus fundamentos nos termos do rito aplicável.
 3. Relacione cada pedido à sequência **fato → prova e localização → norma e fundamento → pedido**. Distinga documento conferido, alegação e inferência. Lacuna impeditiva exige diligência antes da minuta; lacuna preenchível pode aparecer como campo sinalizado no rascunho.
 4. Aplique o [protocolo de jurisprudência e doutrina](../../protocolos/pesquisa-jurisprudencia-e-doutrina.md). Reconfira vigência e pertinência, registrando a referência exata. Use a ordem TJGO, STJ, STF e demais tribunais pertinentes e o recorte de dez anos nos termos do protocolo. Na doutrina, priorize livros e mantenha página ou folha, edição e fonte efetivamente consultada.
+
+## Revisão por pedido
+
+Aplique a [ficha de revisão por pedido](./revisao-por-pedido.md) para vincular o trecho atual da peça ao fato, à prova, ao fundamento e à pendência. Use as linhas de competência para conferir o abatimento quando houver valores a conciliar.
 
 ## Redação e apresentação
 
