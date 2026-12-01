@@ -33,6 +33,7 @@ test("a validação humana perde vigência com a troca de versão ou prova",()=>
   assert.equal(result.balance,40000);
   const approved = {...row,approval:{note:"Conferência fictícia",date:"2026-12-01",signature:result.signature}};
   assert.equal(evaluate(approved).status,"approved");
+  assert.equal(evaluateReview(approved,c,[attachment],[{...source,scope:"",fit:""}]).status,"approved");
   assert.equal(evaluate(approved,{...c,piece:{...c.piece,revision:"minuta-b"}}).status,"ready");
   assert.equal(evaluate(approved,{...c,proofs:[{...proof,location:"p. 2"}]}).status,"ready");
   assert.equal(evaluate(approved,c,[]).status,"blocked");

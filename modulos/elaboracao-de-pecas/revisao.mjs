@@ -57,12 +57,13 @@ export function evaluateReview(row,c,attachments,sources) {
   if (row.paid!==null && row.credited!==null && row.paid!==row.credited) flag("credit","Concilie o pagamento informado com o abatimento no demonstrativo.");
   if (row.due!==null && row.credited!==null && row.credited>row.due) flag("balance","Confira o abatimento superior ao valor previsto.");
   const balance = row.due===null || row.credited===null ? null : row.due-row.credited;
+  const values = (...fields)=>fields.map(field=>field ?? "");
   const signature = JSON.stringify([
     row.title,row.pieceText,c.piece?.revision || "",row.notes,row.period,row.due,row.paid,row.credited,row.needsAttachment,
-    fact && [fact.id,fact.title,fact.date,fact.origin,fact.detail,fact.status],
-    proof && [proof.id,proof.title,proof.origin,proof.location,proof.detail,proof.status,proof.factId,proof.relation],
-    source && [source.id,source.title,source.origin,source.ref,source.location,source.status,source.auditDate,source.scope,source.position,source.fit,source.analysis,source.url],
-    gap && [gap.id,gap.title,gap.impact,gap.action,gap.status,gap.note,gap.validatedAt],
+    fact && values(fact.id,fact.title,fact.date,fact.origin,fact.detail,fact.status),
+    proof && values(proof.id,proof.title,proof.origin,proof.location,proof.detail,proof.status,proof.factId,proof.relation),
+    source && values(source.id,source.title,source.origin,source.ref,source.location,source.status,source.auditDate,source.scope,source.position,source.fit,source.analysis,source.url),
+    gap && values(gap.id,gap.title,gap.impact,gap.action,gap.status,gap.note,gap.validatedAt),
     attachment && [attachment.version || attachment.id,attachment.name,attachment.size]
   ]);
   const status = states[issues.length ? 0 : row.approval?.signature===signature ? 2 : 1];
