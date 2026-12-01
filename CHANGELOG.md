@@ -1,11 +1,14 @@
 # Histórico de versões
 
-## 01/12/2026 · Revisão pré-protocolo por pedido
+## 01/12/2026 · Site privado, versão 6
 
 - Módulo 1.1 com ficha por pedido, critérios de conferência e conciliação por competência.
 - Cenários fictícios para prova indisponível, pagamento parcial e alteração do texto da peça.
 - Validação automatizada de links internos, campos do modelo e casos de teste.
-- Este registro será complementado com a versão publicada e os resultados da verificação do site.
+- Publicados no site a ficha interativa, a nota interna em Word e o backup completo por caso, com restauração dos anexos e vínculos.
+- Método publicado com base na [revisão b21db7a](https://github.com/wellingtonorizona-ux/meu-segundo-cerebro/commit/b21db7a611a8330530f8d5eccbb7a3484695e142), incorporada no [pull request nº 1](https://github.com/wellingtonorizona-ux/meu-segundo-cerebro/pull/1).
+- A [execução nº 4 do GitHub Actions](https://github.com/wellingtonorizona-ux/meu-segundo-cerebro/actions/runs/46653593857) passou nas verificações de links, modelo e testes de revisão da proposta.
+- No navegador foram conferidos o abatimento, o anexo ausente, a validação humana após recarregar e a necessidade de revisar quando a minuta muda. O Word e a nota de revisão foram abertos para comparação. A restauração do ZIP preservou a peça, o anexo e seu vínculo e a decisão registrada.
 
 ## 30/11/2026 · Site privado, versão 5
 
