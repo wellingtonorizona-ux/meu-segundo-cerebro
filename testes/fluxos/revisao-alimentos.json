@@ -1,0 +1,13 @@
+{
+  "synthetic": true,
+  "title": "Piloto fictício de revisão de alimentos",
+  "periods": [
+    {"id":"periodo-a","label":"Competência A","due":60000,"paid":20000,"credited":0,"attachment":true,"expected":["credit"]},
+    {"id":"periodo-b","label":"Competência B","due":60000,"paid":0,"credited":0,"attachment":false,"expected":["attachment"]}
+  ],
+  "editedPiece": {
+    "before": "a) Cobrar as parcelas simuladas conforme demonstrativo.",
+    "after": "a) Cobrar as parcelas simuladas após conferir o demonstrativo.",
+    "expected": ["piece"]
+  }
+}
