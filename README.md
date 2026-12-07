@@ -28,6 +28,8 @@ O projeto agora possui uma arquitetura operacional em evolução:
 4. **Comandos Operacionais** — atalhos para uso diário.
 5. **Suíte de Testes** — casos controlados para detectar falhas e validar evoluções.
 
+6. **[Uso supervisionado de agentes de IA](./protocolos/agentes-ia-supervisionados.md)** — documentos, cronologias, lacunas probatórias, pesquisa e minutas com acesso limitado e autorização humana para ações externas.
+
 ### Fluxo
 
 **ENTRADA → TRIAGEM → EVIDÊNCIAS → PESQUISA → ANÁLISE → FORMATO → PRODUÇÃO → VERIFIQUE-ME → AUDITORIA → VALIDAÇÃO**
