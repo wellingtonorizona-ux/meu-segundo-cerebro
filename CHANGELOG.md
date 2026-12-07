@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## 07/12/2026 · Protocolo de agentes de IA, versão 1.0
+
+- Referências do Radar verificadas e incorporadas ao método de delegação supervisionada.
+- Comando /AGENTE-SUPERVISIONADO para documentos, cronologias, lacunas, pesquisa e minutas.
+- Controles de acesso, trilha de fontes, autorização por ação externa e critérios para piloto fictício. Revisão documental no GitHub.
+
 ## 01/12/2026 · Site privado, versão 6
 
 - Módulo 1.1 com ficha por pedido, critérios de conferência e conciliação por competência.
