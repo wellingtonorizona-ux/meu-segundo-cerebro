@@ -11,6 +11,7 @@ Esta pasta reúne os protocolos que definem como o Segundo Cérebro deve analisa
 | [PC-SCJ 2.0 — Prompt Mestre de Operação](./PC-SCJ-2.0-Prompt-Mestre.md) | Transformar os protocolos em um fluxo operacional único para análise jurídica assistida por IA. | 2.0 |
 | [Pesquisa de jurisprudência e doutrina](./pesquisa-jurisprudencia-e-doutrina.md) | Localizar, analisar e auditar precedentes e fontes doutrinárias do caso concreto. | 1.1 |
 | [Uso supervisionado de agentes de IA](./agentes-ia-supervisionados.md) | Delegar atividades internas com fontes rastreáveis, acesso limitado e autorização humana para ações externas. | 1.0 |
+| [Apresentação visual e audiovisual](./apresentacao-visual-e-audiovisual.md) | Abrir pela providência, lacuna ou conclusão, conforme o caso, e expor a prova decisiva. | 1.1 |
 
 ## Princípio geral
 

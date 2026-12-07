@@ -1,10 +1,10 @@
 # Apresentação visual e audiovisual das análises jurídicas
 
-Versão 1.0 · Complemento operacional do [PC-SCJ 2.0](./PC-SCJ-2.0-Prompt-Mestre.md)
+Versão 1.1 · 07/12/2026 · Complemento operacional do [PC-SCJ 2.0](./PC-SCJ-2.0-Prompt-Mestre.md)
 
 ## Padrão de resposta
 
-1. Abra com a decisão em jogo, a recomendação provisória ou atual, o fato decisivo e a próxima providência. Se houver prazo crítico, dê destaque e indique se está confirmado.
+1. Escolha a primeira linha conforme os [critérios de abertura](#critérios-de-abertura). Destaque a decisão em jogo e o estado de verificação do prazo crítico, se houver.
 2. Escolha um visual principal quando ele ajudar a decidir ou compreender. Use títulos descritivos, rótulos curtos e uma legenda em palavras para os estados relevantes. Use cor como reforço. Posicione a prova ou referência perto do ponto que ela sustenta.
 3. Apresente a fundamentação com fontes oficiais, evidências, hipótese contrária, incerteza que pode mudar o desfecho e validação do advogado. Preserve o vínculo entre visual e análise, inclusive quando a conclusão for condicional.
 4. Ofereça uma exploração concreta quando houver cenários comparáveis. Por exemplo, “Se a prova X chegar, explique o que muda”. Atualize a recomendação com a premissa escolhida e mostre os pontos que ainda dependem de verificação.
@@ -17,6 +17,22 @@ Versão 1.0 · Complemento operacional do [PC-SCJ 2.0](./PC-SCJ-2.0-Prompt-Mestr
 | Conferir um conjunto de provas | Mapa de evidências com fato, documento e página, lacuna e impacto. |
 | Entender como premissas mudam o resultado | Cenários em conversa. Se houver necessidade de controles reutilizáveis e ambiente compatível, prévia interativa com seleção de premissas, sem envio de dados a serviços externos. |
 | Acompanhar uma explicação falada | Resumo narrado ou vídeo curto, sob demanda e conforme os recursos disponíveis. |
+
+## Critérios de abertura
+
+| Situação | Primeira linha | Exemplo fictício |
+|---|---|---|
+| Há uma providência sustentada pelos autos | Indique a ação e, se conferido, o prazo aplicável. | **Apresente a manifestação até [data confirmada].** |
+| Falta informação capaz de mudar a decisão | Identifique a lacuna e diga onde buscar a informação. Aponte abaixo qual decisão depende dela. | **Localize o aceite ou outra prova da entrega antes de decidir pelo ajuizamento.** |
+| Há urgência e uma lacuna decisiva | Indique a verificação ou medida imediata sustentada pelo material disponível e explicite a pendência. | **Confira agora o registro de ciência no PJe. A data final segue pendente.** |
+| A pergunta admite resposta direta | Apresente a conclusão e traga na mesma abertura qualquer condição capaz de alterar seu alcance. | **O precedente trata da hipótese [X]. A aplicação depende de confirmar [fato].** |
+| A entrega é uma minuta | Na nota interna, indique o estado real da minuta e a pendência de maior impacto, se houver. | **A minuta está redigida. Valide o saldo por competência antes de fechar o pedido.** |
+
+Logo abaixo da abertura, vincule cada afirmação decisiva à fonte, com identificação do documento e página, evento processual ou referência oficial verificável, conforme o material. Distinga o que está **confirmado**, o que é **inferência** e o que segue **pendente**. Se o prazo estiver em aberto, identifique o dado que falta e onde conferi-lo.
+
+Numere etapas quando houver sequência de ações. Use estimativas de duração apenas quando houver base e exponha as premissas relevantes. Mantenha a síntese curta e preserve na análise completa fundamentos, ressalvas, provas e pedidos relevantes. A aprovação profissional e a autorização específica para ações externas cabem ao advogado.
+
+No `/VISUAL`, dê destaque à lacuna que pode mudar a decisão e ligue, no mapa, o fato a confirmar, a prova procurada, o local de busca e o efeito sobre a estratégia. Indique quais cenários dependem da diligência.
 
 ## Imagem e audiovisual
 
@@ -41,7 +57,7 @@ Em texto: quando a prova chega, confira o que demonstra e compare as vias plaus�
 
 ## Conferência antes da entrega
 
-- A recomendação e a condição para reavaliar estão visíveis?
+- A primeira linha mostra a ação, a lacuna, a conclusão ou o estado da minuta conforme a decisão em jogo?
 - O visual repete corretamente datas, valores, status das provas e condições da análise?
 - Fatos relatados, dados conferidos e hipóteses são distinguíveis por texto?
 - É possível localizar os documentos e as fontes da conclusão?
@@ -49,6 +65,7 @@ Em texto: quando a prova chega, confira o que demonstra e compare as vias plaus�
 
 ## Referências de apresentação
 
+- [Ayoub Ghriss, I Have ADHD](https://github.com/ayghri/i-have-adhd) e [Reel de Thiago Otto](https://www.instagram.com/reel/DgNwLQotMUb/). Inspiraram a abertura direta e a indicação do progresso. Os critérios jurídicos acima são uma adaptação ao PC-SCJ.
 - [Mayer e Fiorella, coerência e sinalização na aprendizagem multimídia](https://www.cambridge.org/core/books/abs/cambridge-handbook-of-multimedia-learning/principles-for-reducing-extraneous-processing-in-multimedia-learning-coherence-signaling-redundancy-spatial-contiguity-and-temporal-contiguity-principles/CD5B7AE1279A9AB81F8EEBB53DBEC86E).
 - [GitHub, diagramas Mermaid em Markdown](https://docs.github.com/pt/get-started/writing-on-github/working-with-advanced-formatting/creating-diagrams).
 - [W3C, transcrições audiovisuais](https://www.w3.org/WAI/media/av/transcripts/) e [legendas](https://www.w3.org/WAI/perspective-videos/captions/).

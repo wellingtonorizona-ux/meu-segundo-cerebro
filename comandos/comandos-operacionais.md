@@ -1,6 +1,6 @@
 # Comandos Operacionais do Segundo Cérebro
 
-- Versão: 1.1
+- Versão: 1.2
 - Data: 2026-12-07
 - Base: PC-SCJ 2.0
 
@@ -14,6 +14,7 @@ Comando:
 
 > /ANALISAR
 > Analise o caso abaixo pelo PC-SCJ 2.0. Faça triagem, classifique fatos e lacunas, identifique as questões jurídicas, pesquise fontes verificáveis quando possível, apresente teses, escolha o formato adequado, indique riscos e execute VERIFIQUE-ME antes da conclusão. Não invente informações ausentes.
+> Use os [critérios de abertura](../protocolos/apresentacao-visual-e-audiovisual.md#critérios-de-abertura) e identifique a fonte da afirmação decisiva.
 
 ## 2. /VERIFIQUE-ME
 
@@ -140,6 +141,7 @@ Comando:
 
 > /PRAZO
 > Analise o prazo informado. Identifique termo inicial, regra de contagem, dias úteis ou corridos, suspensões, feriados relevantes e termo final. Não conclua sem confirmar os dados necessários. Se houver qualquer dúvida factual ou normativa, destaque-a.
+> Abra com a providência e a data-limite quando estiverem confirmadas. Se faltar dado crítico, indique a verificação imediata e a premissa pendente.
 
 ## 16. /CALCULAR
 
@@ -168,7 +170,7 @@ Comando:
 > /SEGUNDO-CÉREBRO
 > Aplique o PC-SCJ 2.0 e o PLJC 1.0 à tarefa. Antes de responder, faça triagem, identifique lacunas, escolha o formato adequado, pesquise quando necessário, sinalize incertezas e execute a auditoria proporcional ao risco.
 
-> Abra com uma síntese para decisão e inclua um visual quando ele facilitar a compreensão. Siga o [guia de apresentação visual e audiovisual](../protocolos/apresentacao-visual-e-audiovisual.md).
+> Abra conforme os [critérios de abertura do guia de apresentação](../protocolos/apresentacao-visual-e-audiovisual.md#critérios-de-abertura) e inclua um visual quando ele facilitar a compreensão.
 
 > Quando a questão jurídica do caso exigir jurisprudência ou doutrina, aplique o [protocolo de pesquisa auditável](../protocolos/pesquisa-jurisprudencia-e-doutrina.md) conforme a matéria e as fontes disponíveis.
 
@@ -211,7 +213,7 @@ Usar quando houver risco de uma conclusão baseada em informação insuficiente.
 
 ## 22. /VISUAL
 
-> Apresente a análise conforme o [guia de apresentação visual e audiovisual](../protocolos/apresentacao-visual-e-audiovisual.md). Destaque a recomendação, a prova decisiva e a próxima providência. Quando houver alternativas plausíveis, mostre o que mudaria em cada cenário. Preserve as fontes e a validação profissional. Se eu pedir áudio ou vídeo, use a modalidade disponível e entregue a versão escrita correspondente.
+> Apresente a análise conforme o [guia de apresentação visual e audiovisual](../protocolos/apresentacao-visual-e-audiovisual.md). Destaque a prova decisiva ou a lacuna que pode mudar a decisão. Relacione o fato a confirmar, a diligência para obter a prova e o efeito sobre a estratégia. Quando houver alternativas plausíveis, mostre o que mudaria em cada cenário. Preserve as fontes e a validação profissional. Se eu pedir áudio ou vídeo, use a modalidade disponível e entregue a versão escrita correspondente.
 
 ## 23. /JURISPRUDÊNCIA-E-DOUTRINA
 

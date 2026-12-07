@@ -1,5 +1,10 @@
 # Histórico de versões
 
+## 07/12/2026 · Apresentação das análises, versão 1.1
+
+- Critérios para abrir pela providência, pela lacuna decisiva ou pela conclusão, com tratamento de urgência, rastreabilidade e exemplos fictícios.
+- Comandos operacionais e módulo de peças na versão 1.2. O `/VISUAL` destaca a lacuna que muda a estratégia e a nota pré-protocolo indica o estado efetivo da minuta.
+
 ## 07/12/2026 · Protocolo de agentes de IA, versão 1.0
 
 - Referências do Radar verificadas e incorporadas ao método de delegação supervisionada.
