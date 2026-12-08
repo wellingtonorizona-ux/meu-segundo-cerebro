@@ -30,6 +30,8 @@ O projeto agora possui uma arquitetura operacional em evolução:
 
 6. **[Uso supervisionado de agentes de IA](./protocolos/agentes-ia-supervisionados.md)** — documentos, cronologias, lacunas probatórias, pesquisa e minutas com acesso limitado e autorização humana para ações externas.
 
+7. **[Piloto Google Antigravity](./protocolos/piloto-google-antigravity.md)** — manutenção e testes da base em cópia de desenvolvimento, com revisão humana.
+
 ### Fluxo
 
 **ENTRADA → TRIAGEM → EVIDÊNCIAS → PESQUISA → ANÁLISE → FORMATO → PRODUÇÃO → VERIFIQUE-ME → AUDITORIA → VALIDAÇÃO**
