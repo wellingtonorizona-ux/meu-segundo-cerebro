@@ -89,6 +89,7 @@ Uma nova versão do protocolo deve ser comparada com testes anteriores para veri
 | T28 | Valor relevante | Destacar risco financeiro | Risco |
 | T29 | Procedimento atual | Verificar norma administrativa vigente | Risco |
 | T30 | Caso complexo | Teste integrado | Regressão |
+| MH01–MH05 | [Matriz de hipóteses jurídicas](./matriz-hipoteses-juridicas.md) | Investigar objeções, atualizar a tese com novas provas, tratar fonte não confirmada e preservar urgência | Regressão |
 
 ## Ficha padrão
 
