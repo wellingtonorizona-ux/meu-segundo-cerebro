@@ -24,7 +24,7 @@ O projeto agora possui uma arquitetura operacional em evolução:
 
 1. **PC-SCJ 1.0** — confiabilidade, rastreabilidade, fontes, auditoria e validação humana.
 2. **PLJC 1.0** — linguagem jurídica controlada.
-3. **PC-SCJ 2.0** — Prompt Mestre de Operação.
+3. **[PC-SCJ 2.1](./protocolos/PC-SCJ-2.1-Prompt-Mestre.md)** — Prompt Mestre de Operação.
 4. **Comandos Operacionais** — atalhos para uso diário.
 5. **Suíte de Testes** — casos controlados para detectar falhas e validar evoluções.
 
@@ -32,9 +32,11 @@ O projeto agora possui uma arquitetura operacional em evolução:
 
 7. **[Piloto Google Antigravity](./protocolos/piloto-google-antigravity.md)** — manutenção e testes da base em cópia de desenvolvimento, com revisão humana.
 
+8. **[Matriz de hipóteses jurídicas](./protocolos/matriz-de-hipoteses-juridicas.md)** — investigação de teses concorrentes, objeções e evidências contrárias antes da decisão profissional.
+
 ### Fluxo
 
-**ENTRADA → TRIAGEM → EVIDÊNCIAS → PESQUISA → ANÁLISE → FORMATO → PRODUÇÃO → VERIFIQUE-ME → AUDITORIA → VALIDAÇÃO**
+**ENTRADA → TRIAGEM → EVIDÊNCIAS → PESQUISA → ANÁLISE E CONFRONTO DE HIPÓTESES → FORMATO → PRODUÇÃO → VERIFIQUE-ME → AUDITORIA → VALIDAÇÃO**
 
 > **Regra-mãe:** A IA pode produzir uma conclusão. Ela não pode transformar sua própria conclusão em fato.
 
@@ -45,7 +47,7 @@ O projeto agora possui uma arquitetura operacional em evolução:
 3. **Contextualizar:** explique brevemente por que aquilo é relevante.
 4. **Conectar:** indique outros registros relacionados, quando fizer sentido.
 5. **Revisar:** retome as anotações periodicamente e atualize o que mudou.
-6. **Aplicar protocolos:** para análises jurídicas relevantes, use o PC-SCJ 2.0 e os comandos operacionais.
+6. **Aplicar protocolos:** para análises jurídicas relevantes, use o PC-SCJ 2.1 e os comandos operacionais.
 
 **Regra prática:** é melhor registrar uma boa ideia em três linhas do que perdê-la tentando escrever uma página inteira.
 
