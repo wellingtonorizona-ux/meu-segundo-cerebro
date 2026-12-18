@@ -1,5 +1,12 @@
 # Histórico de versões
 
+## 18/12/2026 · Matriz de hipóteses jurídicas, versão 1.0
+
+- PC-SCJ 2.1: investigação simétrica de teses, fontes e provas, revisão diante da objeção mais forte e justificativa da escolha profissional. Versão 2.0 preservada como referência histórica.
+- Comandos operacionais e módulo de peças na versão 1.3. Novo comando `/HIPÓTESES-JURÍDICAS`, incorporado ao fluxo de análise, confronto, auditoria e minutas.
+- Cinco cenários de regressão fictícios (MH01–MH05), com critérios de avaliação e execução independente pendente.
+- Revisão metodológica versionada no GitHub. Integração à interface do site e validação da operação de agentes seguem pendentes.
+
 ## 07/12/2026 · Apresentação das análises, versão 1.1
 
 - Critérios para abrir pela providência, pela lacuna decisiva ou pela conclusão, com tratamento de urgência, rastreabilidade e exemplos fictícios.
