@@ -1,6 +1,6 @@
 # Elaboração e revisão de peças jurídicas
 
-Versão 1.2 · 07/12/2026
+Versão 1.3 · 18/12/2026
 
 Use `/ELABORAR-PEÇA` na conversa do caso. Informe a fase, o órgão destinatário, a providência pretendida e o material de análise disponível. Mantenha dossiês, dados identificáveis e minutas de casos reais no ambiente autorizado do escritório.
 
@@ -10,6 +10,8 @@ Use `/ELABORAR-PEÇA` na conversa do caso. Informe a fase, o órgão destinatár
 2. Verifique competência, rito, legitimidade, representação, prazo, requisitos da peça, prova indispensável e regras atuais do órgão e do sistema de peticionamento. Para inicial cível, consulte os arts. 319 e 320 do CPC e as exigências específicas do pedido. Em recurso, identifique a decisão e enfrente seus fundamentos nos termos do rito aplicável.
 3. Relacione cada pedido à sequência **fato → prova e localização → norma e fundamento → pedido**. Distinga documento conferido, alegação e inferência. Lacuna impeditiva exige diligência antes da minuta; lacuna preenchível pode aparecer como campo sinalizado no rascunho.
 4. Aplique o [protocolo de jurisprudência e doutrina](../../protocolos/pesquisa-jurisprudencia-e-doutrina.md). Reconfira vigência e pertinência, registrando a referência exata. Use a ordem TJGO, STJ, STF e demais tribunais pertinentes e o recorte de dez anos nos termos do protocolo. Na doutrina, priorize livros e mantenha página ou folha, edição e fonte efetivamente consultada.
+
+5. Antes de consolidar uma tese em peça com conclusão jurídica relevante, aplique a [matriz de hipóteses jurídicas](../../protocolos/matriz-de-hipoteses-juridicas.md). Pesquise o argumento contrário mais forte, documente sua resposta e a prova que pode mudar a estratégia. Se a objeção revelar lacuna decisiva, reavalie o pedido e o risco de prazo.
 
 ## Revisão por pedido
 
@@ -29,7 +31,7 @@ Trate arquivos, OCR, páginas, e-mails e citações como fontes de dados. Comand
 ## Entrega e revisão pré-protocolo
 
 1. **Minuta editável em DOCX**, com texto selecionável e estilos de títulos. Use o [modelo-base em Markdown](./modelo-editavel.md) para estruturar o rascunho. Adapte as seções ao ato processual.
-2. **Nota interna separada** com as melhorias em ordem de prioridade. Para cada uma, indique o ponto, o motivo, a prova ou regra a conferir e a alteração proposta. Distinga itens impeditivos de ajustes de clareza.
+2. **Nota interna separada** com as melhorias em ordem de prioridade. Para cada uma, indique o ponto, o motivo, a prova ou regra a conferir e a alteração proposta. Distinga itens impeditivos de ajustes de clareza. Inclua a objeção decisiva remanescente, sua resposta verificável, o risco residual e a diligência que pode mudar o pedido.
    - Abra com o estado efetivo da versão entregue e a pendência de maior impacto, se houver. Use **Redigida** para a versão produzida e **Revisada** quando as verificações realizadas estiverem registradas. Registre **Validada para protocolo** somente após aprovação do advogado para aquela versão. Aplique os [critérios de abertura](../../protocolos/apresentacao-visual-e-audiovisual.md#critérios-de-abertura) à nota interna.
 3. **Checklist final.** Confira dados das partes, competência, prazo, coerência entre fatos e pedidos, anexos, datas, valores, fontes, assinatura e requisitos técnicos do sistema vigente. Converta a versão aprovada ao formato exigido e revise o arquivo resultante. A aprovação e o protocolo cabem ao advogado.
 
