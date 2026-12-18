@@ -8,7 +8,8 @@ Esta pasta reúne os protocolos que definem como o Segundo Cérebro deve analisa
 |---|---|---|
 | [PC-SCJ — Protocolo de Confiabilidade do Segundo Cérebro Jurídico](./PC-SCJ-1.0.md) | Controlar evidências, fontes, incertezas, auditoria e validação humana em análises jurídicas. | 1.0 |
 | [PLJC — Padrão de Linguagem Jurídica Controlada](./PLJC-1.0.md) | Definir regras de comunicação jurídica clara, precisa, verificável e adequada para uso humano e por IA. | 1.0 |
-| [PC-SCJ 2.0 — Prompt Mestre de Operação](./PC-SCJ-2.0-Prompt-Mestre.md) | Transformar os protocolos em um fluxo operacional único para análise jurídica assistida por IA. | 2.0 |
+| [PC-SCJ 2.1 — Prompt Mestre de Operação](./PC-SCJ-2.1-Prompt-Mestre.md) | Transformar os protocolos em um fluxo operacional único, com investigação e confronto de hipóteses. | 2.1 |
+| [Matriz de hipóteses jurídicas](./matriz-de-hipoteses-juridicas.md) | Testar as teses concorrentes com provas e fundamentos favoráveis e contrários, revisando a recomendação. | 1.0 |
 | [Pesquisa de jurisprudência e doutrina](./pesquisa-jurisprudencia-e-doutrina.md) | Localizar, analisar e auditar precedentes e fontes doutrinárias do caso concreto. | 1.1 |
 | [Uso supervisionado de agentes de IA](./agentes-ia-supervisionados.md) | Delegar atividades internas com fontes rastreáveis, acesso limitado e autorização humana para ações externas. | 1.0 |
 | [Apresentação visual e audiovisual](./apresentacao-visual-e-audiovisual.md) | Abrir pela providência, lacuna ou conclusão, conforme o caso, e expor a prova decisiva. | 1.1 |
@@ -25,7 +26,7 @@ O Segundo Cérebro deve separar:
 2. **Triagem:** identificação do problema e do resultado esperado.
 3. **Evidências:** fatos, normas, jurisprudência, doutrina, interpretações, hipóteses e assunções.
 4. **Pesquisa:** localização e verificação das fontes necessárias.
-5. **Análise:** raciocínio jurídico e comparação de teses.
+5. **Análise:** raciocínio jurídico, investigação da objeção mais forte e comparação de hipóteses.
 6. **Formato:** escolha justificada da melhor forma de apresentar o resultado.
 7. **Produção:** resposta em linguagem controlada.
 8. **Auditoria:** verificação das fontes, do raciocínio e das incertezas.
@@ -41,6 +42,7 @@ Principais comandos:
 - /VERIFIQUE-ME
 - /PESQUISAR
 - /CONFRONTAR-TESES
+- /HIPÓTESES-JURÍDICAS
 - /CRIAR-MATRIZ
 - /CRIAR-FLUXO
 - /CRIAR-CHECKLIST
