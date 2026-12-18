@@ -1,5 +1,7 @@
 # PC-SCJ 2.0 — Prompt Mestre de Operação
 
+> Versão histórica. Para novas análises, consulte o [PC-SCJ 2.1 — Prompt Mestre de Operação](./PC-SCJ-2.1-Prompt-Mestre.md), que incorpora a matriz de hipóteses jurídicas.
+
 - Versão: 2.0
 - Data: 2026-11-09
 - Status: Em desenvolvimento
